@@ -1,6 +1,6 @@
 This project was made for fun in my free time. It was intended to be a 3D map of the world used by the ArmA II mod DayZ.
 
-The controls are WASD Shift and Ctrl to move, hold left mouse button and move the mouse to look around.
+The controls are WASD, Shift and Ctrl to move, hold left mouse button and move the mouse to look around.
 
 The App, when downloaded will run on Internet Explorer. Chrome has security issues with loading local resources (the heightmap image). Firefox has not been tested for 4 years and may not work anymore.
 
